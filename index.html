@@ -31,6 +31,7 @@
           <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#timeline">Timeline</a></li>
           <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#register">Register</a></li>
           <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#rules">Rules</a></li>
+          <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#resources">Data &amp; Models</a></li>
           <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#faq">FAQ</a></li>
           <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#organizers">Organizers</a></li>
           <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#volunteers">Volunteers</a></li>
@@ -74,6 +75,13 @@
         <h2 class="section-title">News</h2>
       </div>
       <ul class="news-list">
+        <li class="news-item">
+          <div class="news-date">Nov 23, 2026 (AoE)</div>
+          <div class="news-body">
+            <span class="badge badge-new">Data &amp; Models</span>
+            The <strong>list of external data resources and pre-trained models allowed</strong> for the RoboHEARD 2027 Challenge is now available. Please refer to the new <a href="#resources">Data &amp; Models</a> tab for the complete list of datasets and checkpoints, together with their official links.
+          </div>
+        </li>
         <li class="news-item">
           <div class="news-date">Oct 21, 2026 (AoE)</div>
           <div class="news-body">
@@ -485,6 +493,687 @@
         </table>
       </div>
       <p class="mb-0 text-muted">Verification of the latency requirements for the online track (ED P95 ≤ 1.5 s and Time to First Stable Token (TTFST) P95 ≤ 4.5 s) is mandatory for the top-5 performing teams. By default, teams submit a Docker container exposing the standardized streaming API, which the organizers run on a provided password-enabled GPU server; alternatively, teams may provide a hosted API endpoint running on the same organizer-controlled server. Latency is always measured on organizer hardware.</p>
+    </div>
+  </section>
+
+  <!-- Data & Models -->
+  <section class="section-section" id="resources">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="section-title">Data &amp; Models</h2>
+      </div>
+      <p>
+        Participants may use any <strong>openly and freely accessible</strong> datasets and pre-trained models,
+        provided that they are reported to the organizers before <strong>November 30, 2026</strong> and documented
+        in the system description with citations or links (see <a href="#rules">Rules</a>). The list below compiles
+        the external data resources and pre-trained checkpoints that are explicitly allowed for the
+        <strong>RoboHEARD 2027 Challenge</strong>.
+      </p>
+      <div class="alert alert-info" role="alert">
+        <i class="fa-solid fa-circle-info me-2"></i>
+        The <strong>Added</strong> column indicates the date on which a resource was added to the allowed list.
+        All links point to the official distribution pages of the corresponding datasets or models.
+      </div>
+
+      <h3 class="subsection-title">Datasets <span class="badge badge-new">53</span></h3>
+      <p class="text-muted">Speech, speaker, meeting, separation, and audio-visual datasets permitted for training and evaluation.</p>
+          <div class="table-responsive">
+            <table class="table table-striped align-middle resource-table">
+              <thead>
+                <tr><th>Resource</th><th>Added</th><th>Official Link</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>AISHELL-1</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://www.openslr.org/33/" target="_blank" rel="noopener">OpenSLR</a></td>
+                </tr>
+                <tr>
+                  <td>AISHELL-2</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://aishelltech.com/aishell_2" target="_blank" rel="noopener">AISHELL</a></td>
+                </tr>
+                <tr>
+                  <td>AISHELL-3</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://www.openslr.org/93/" target="_blank" rel="noopener">OpenSLR</a></td>
+                </tr>
+                <tr>
+                  <td>AISHELL-4</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://www.openslr.org/111/" target="_blank" rel="noopener">OpenSLR</a></td>
+                </tr>
+                <tr>
+                  <td>AISHELL-5</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://openslr.org/159/" target="_blank" rel="noopener">OpenSLR</a></td>
+                </tr>
+                <tr>
+                  <td>AISHELL-6A</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://www.aishelltech.com/AISHELL_6A" target="_blank" rel="noopener">AISHELL</a></td>
+                </tr>
+                <tr>
+                  <td>AISHELL-6B</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://www.aishelltech.com/AISHELL_6B" target="_blank" rel="noopener">AISHELL</a></td>
+                </tr>
+                <tr>
+                  <td>AISHELL6-Whisper</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://zutm.github.io/AISHELL6-Whisper/index.html" target="_blank" rel="noopener">Project Page</a></td>
+                </tr>
+                <tr>
+                  <td>AISHELL-7A</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://www.aishelltech.com/AISHELL_7A" target="_blank" rel="noopener">AISHELL</a></td>
+                </tr>
+                <tr>
+                  <td>AISHELL-WakeUp-1</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://aishelltech.com/wakeup_data" target="_blank" rel="noopener">AISHELL</a></td>
+                </tr>
+                <tr>
+                  <td>HI-MIA</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://www.openslr.org/85/" target="_blank" rel="noopener">OpenSLR</a></td>
+                </tr>
+                <tr>
+                  <td>RealMAN</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://github.com/Audio-WestlakeU/RealMAN" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>SMIIP-NV</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://www.aishelltech.com/aishell_SMIIP_NV" target="_blank" rel="noopener">AISHELL</a></td>
+                </tr>
+                <tr>
+                  <td>AliMeeting</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://www.modelscope.cn/datasets/modelscope/AliMeeting" target="_blank" rel="noopener">ModelScope</a></td>
+                </tr>
+                <tr>
+                  <td>MISP2021 / MISP2022</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://challenge.xfyun.cn/misp_dataset" target="_blank" rel="noopener">Data Page</a></td>
+                </tr>
+                <tr>
+                  <td>MISP2025 / MISP-Meeting</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://mispchallenge.github.io/mispchallenge2025/" target="_blank" rel="noopener">Challenge Page</a></td>
+                </tr>
+                <tr>
+                  <td>AMI Meeting Corpus</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://groups.inf.ed.ac.uk/ami/corpus/" target="_blank" rel="noopener">Corpus Page</a></td>
+                </tr>
+                <tr>
+                  <td>ICSI Meeting Corpus</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://groups.inf.ed.ac.uk/ami/icsi/download/" target="_blank" rel="noopener">Download Page</a></td>
+                </tr>
+                <tr>
+                  <td>MagicData-RAMC</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://www.openslr.org/123/" target="_blank" rel="noopener">OpenSLR</a></td>
+                </tr>
+                <tr>
+                  <td>WenetSpeech</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://github.com/wenet-e2e/wenetspeech" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>LibriCSS</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://github.com/chenzhuo1011/libri_css" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>MUSAN</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://www.openslr.org/17/" target="_blank" rel="noopener">OpenSLR</a></td>
+                </tr>
+                <tr>
+                  <td>RIRS_NOISES</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://www.openslr.org/28/" target="_blank" rel="noopener">OpenSLR</a></td>
+                </tr>
+                <tr>
+                  <td>LibriSpeech</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://www.openslr.org/12/" target="_blank" rel="noopener">OpenSLR</a></td>
+                </tr>
+                <tr>
+                  <td>VoxCeleb1 / VoxCeleb2</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://www.robots.ox.ac.uk/~vgg/data/voxceleb/" target="_blank" rel="noopener">Project Page</a></td>
+                </tr>
+                <tr>
+                  <td>LRS2</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://robots.ox.ac.uk/~vgg/data/lip_reading/lrs2.html" target="_blank" rel="noopener">Project Page</a></td>
+                </tr>
+                <tr>
+                  <td>LRS3</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://www.robots.ox.ac.uk/~vgg/data/lip_reading/" target="_blank" rel="noopener">Project Page</a></td>
+                </tr>
+                <tr>
+                  <td>DIHARD I</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://dihardchallenge.github.io/dihard1/" target="_blank" rel="noopener">Challenge Page</a></td>
+                </tr>
+                <tr>
+                  <td>DIHARD II</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://dihardchallenge.github.io/dihard2/" target="_blank" rel="noopener">Challenge Page</a></td>
+                </tr>
+                <tr>
+                  <td>DIHARD III</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://dihardchallenge.github.io/dihard3/" target="_blank" rel="noopener">Challenge Page</a></td>
+                </tr>
+                <tr>
+                  <td>NOTSOFAR-1</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/microsoft/NOTSOFAR1-Challenge" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>VoxConverse</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/joonson/voxconverse" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>MSDWild</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://x-lance.github.io/MSDWILD/" target="_blank" rel="noopener">Project Page</a></td>
+                </tr>
+                <tr>
+                  <td>LibriMix (Libri2Mix, Libri3Mix)</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/JorisCos/LibriMix" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>WHAM!</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://wham.whisper.ai/" target="_blank" rel="noopener">Project Page</a></td>
+                </tr>
+                <tr>
+                  <td>WHAMR!</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/kamo-naoyuki/whamr" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>CHiME-5 / CHiME-6</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://www.chimechallenge.org/datasets/chime5" target="_blank" rel="noopener">CHiME Datasets</a></td>
+                </tr>
+                <tr>
+                  <td>CHiME-7 / CHiME-8 DASR</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://www.chimechallenge.org/challenges/chime8/" target="_blank" rel="noopener">CHiME Challenge</a></td>
+                </tr>
+                <tr>
+                  <td>CHiME-8 MMCSG</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://www.chimechallenge.org/challenges/chime8/" target="_blank" rel="noopener">CHiME-8</a></td>
+                </tr>
+                <tr>
+                  <td>AVA-AVD</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/showlab/AVA-AVD" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>Common Voice</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://commonvoice.mozilla.org/" target="_blank" rel="noopener">Project Page</a></td>
+                </tr>
+                <tr>
+                  <td>FLEURS</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://huggingface.co/datasets/google/fleurs" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Multilingual LibriSpeech (MLS)</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://openslr.org/94/" target="_blank" rel="noopener">OpenSLR</a></td>
+                </tr>
+                <tr>
+                  <td>VoxPopuli</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/facebookresearch/voxpopuli" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>GigaSpeech</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/SpeechColab/GigaSpeech" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>YODAS</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://huggingface.co/datasets/espnet/yodas" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>VoxBlink2</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://voxblink2.github.io/" target="_blank" rel="noopener">Dataset Page</a></td>
+                </tr>
+                <tr>
+                  <td>3D-Speaker Dataset</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://3dspeaker.github.io/" target="_blank" rel="noopener">Dataset Page</a></td>
+                </tr>
+                <tr>
+                  <td>SmartGlasses Challenge Dataset</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://aslp-lab.github.io/SmartGlasses/" target="_blank" rel="noopener">Official Data Page</a></td>
+                </tr>
+                <tr>
+                  <td>Switchboard-1 Release 2</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://catalog.ldc.upenn.edu/LDC97S62" target="_blank" rel="noopener">LDC97S62</a></td>
+                </tr>
+                <tr>
+                  <td>Fisher English Training (Part 1, Part 2)</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://catalog.ldc.upenn.edu/LDC2004S13" target="_blank" rel="noopener">Part 1</a> &middot; <a href="https://catalog.ldc.upenn.edu/LDC2005S13" target="_blank" rel="noopener">Part 2</a></td>
+                </tr>
+                <tr>
+                  <td>CALLHOME American English Speech</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://catalog.ldc.upenn.edu/LDC97S42" target="_blank" rel="noopener">LDC97S42</a></td>
+                </tr>
+                <tr>
+                  <td>WSJ0 (CSR-I Sennheiser)</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://catalog.ldc.upenn.edu/LDC93S6B" target="_blank" rel="noopener">LDC93S6B</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+      <h3 class="subsection-title">Pre-trained Models <span class="badge badge-new">73</span></h3>
+      <p class="text-muted">Pre-trained ASR, diarization, speaker, separation, and multimodal checkpoints permitted for initialization and fine-tuning.</p>
+          <div class="table-responsive">
+            <table class="table table-striped align-middle resource-table">
+              <thead>
+                <tr><th>Resource</th><th>Added</th><th>Official Link</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Nemotron-3-Diarization</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/nvidia/Nemotron-3-Diarization" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>pyannote Speaker Diarization Community-1</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/pyannote/speaker-diarization-community-1" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>pyannote Speaker Diarization 3.1</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/pyannote/speaker-diarization-3.1" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>DiariZen WavLM Large S80 MD v2</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/BUT-FIT/diarizen-wavlm-large-s80-md-v2" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>SpeechBrain ECAPA-TDNN VoxCeleb</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>FunASR CAM++</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/funasr/campplus" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>WeSpeaker VoxCeleb ResNet34-LM</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet34-LM" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>pyannote Segmentation 3.0</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/pyannote/segmentation-3.0" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Granite Speech 4.1 2B Plus</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/ibm-granite/granite-speech-4.1-2b-plus" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Qwen3-ASR (0.6B, 1.7B)</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/Qwen/Qwen3-ASR-0.6B" target="_blank" rel="noopener">0.6B</a> &middot; <a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B" target="_blank" rel="noopener">1.7B</a></td>
+                </tr>
+                <tr>
+                  <td>Qwen3-ASR-FT-robohead</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/SMIIP-lab/Qwen3-ASR-FT-robohead" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Qwen3-ForcedAligner-0.6B</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Qwen3 (0.6B, 1.7B, 4B)</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/Qwen/Qwen3-0.6B" target="_blank" rel="noopener">0.6B</a> &middot; <a href="https://huggingface.co/Qwen/Qwen3-1.7B" target="_blank" rel="noopener">1.7B</a> &middot; <a href="https://huggingface.co/Qwen/Qwen3-4B" target="_blank" rel="noopener">4B</a></td>
+                </tr>
+                <tr>
+                  <td>Whisper large-v3</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/openai/whisper-large-v3" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Whisper large-v3-turbo</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/openai/whisper-large-v3-turbo" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>MOSS-Transcribe-Diarize</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>VibeVoice-ASR</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/microsoft/VibeVoice-ASR" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>VibeVoice-ASR-Streaming-1.5B</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-1.5B" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>TagSpeech-Alimeeting</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/AudenAI/TagSpeech-Alimeeting" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>TagSpeech-AMI</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/AudenAI/TagSpeech-AMI" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Paraformer-zh-streaming</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/funasr/paraformer-zh-streaming" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Paraformer-zh</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/funasr/paraformer-zh" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Fun-ASR-Nano-2512</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Fun-ASR-MLT-Nano-2512</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/FunAudioLLM/Fun-ASR-MLT-Nano-2512" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>FireRedASR-AED-L</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/FireRedTeam/FireRedASR-AED-L" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>FireRedASR2-AED</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/FireRedTeam/FireRedASR2-AED" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>FireRedASR2-LLM</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/FireRedTeam/FireRedASR2-LLM" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Cohere Transcribe 03-2026</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/CohereLabs/cohere-transcribe-03-2026" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Granite Speech 5.0 2B</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/ibm-granite/granite-speech-5.0-2b" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Granite Speech 5.0 470M TurboCTC</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>NVIDIA Streaming Citrinet 1024 (zh)</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/nvidia/stt_zh_citrinet_1024_gamma_0_25" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Qwen2-Audio-7B</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/Qwen/Qwen2-Audio-7B" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Qwen2-Audio-7B-Instruct</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/Qwen/Qwen2-Audio-7B-Instruct" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Qwen2.5-Omni (3B, 7B)</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/Qwen/Qwen2.5-Omni-3B" target="_blank" rel="noopener">3B</a> &middot; <a href="https://huggingface.co/Qwen/Qwen2.5-Omni-7B" target="_blank" rel="noopener">7B</a></td>
+                </tr>
+                <tr>
+                  <td>Qwen3-Omni-30B-A3B-Instruct</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Qwen3-Omni-30B-A3B-Thinking</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Thinking" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Qwen2.5-VL-7B-Instruct</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Qwen3-VL-Instruct (4B, 8B)</td>
+                  <td class="text-muted">Nov 16, 2026</td>
+                  <td><a href="https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct" target="_blank" rel="noopener">4B</a> &middot; <a href="https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct" target="_blank" rel="noopener">8B</a></td>
+                </tr>
+                <tr>
+                  <td>EEND / EEND-EDA</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/BUTSpeechFIT/EEND" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>EEND-vector-clustering</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/nttcslab-sp/EEND-vector-clustering" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>VBx</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/BUTSpeechFIT/VBx" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>DiCoW</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/BUTSpeechFIT/DiCoW" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>WavLM-Large</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://huggingface.co/microsoft/wavlm-large" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>ReDimNet2</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/IDRnD/redimnet" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>w2v-BERT 2.0 SV</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/ZXHY-82/w2v-BERT-2.0_SV" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>NeMo Sortformer / MSDD / TitaNet</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/NVIDIA/NeMo" target="_blank" rel="noopener">NeMo</a></td>
+                </tr>
+                <tr>
+                  <td>FSMN-VAD</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/modelscope/FunASR" target="_blank" rel="noopener">FunASR</a></td>
+                </tr>
+                <tr>
+                  <td>diart</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://diart.readthedocs.io/" target="_blank" rel="noopener">Documentation</a></td>
+                </tr>
+                <tr>
+                  <td>WeSep</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/wenet-e2e/WeSep" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>MossFormer2 / ClearerVoice</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/modelscope/ClearerVoice" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>SepFormer / DPRNN / Conv-TasNet</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/speechbrain/speechbrain" target="_blank" rel="noopener">SpeechBrain</a> &middot; <a href="https://github.com/asteroid-team/asteroid" target="_blank" rel="noopener">Asteroid</a></td>
+                </tr>
+                <tr>
+                  <td>GSS</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/desh2608/gss" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>USEF-TSE</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/ZBang/USEF-TSE" target="_blank" rel="noopener">Official GitHub</a> &middot; <a href="https://huggingface.co/ZBang/USEF-TSE" target="_blank" rel="noopener">Model Weights</a></td>
+                </tr>
+                <tr>
+                  <td>SenseVoice-Small</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/FunAudioLLM/SenseVoice" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>Kimi-Audio</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/MoonshotAI/Kimi-Audio" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>Voxtral Small 24B</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://huggingface.co/mistralai/Voxtral-Small-24B-2507" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Phi-4-multimodal</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://huggingface.co/microsoft/Phi-4-multimodal-instruct" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>MMS ASR</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://huggingface.co/facebook/mms-1b-all" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>SeamlessM4T v2</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://huggingface.co/facebook/seamless-m4t-v2-large" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Qwen3-8B</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://huggingface.co/Qwen/Qwen3-8B" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>Qwen3.6-27B</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://huggingface.co/Qwen/Qwen3.6-27B" target="_blank" rel="noopener">Hugging Face</a></td>
+                </tr>
+                <tr>
+                  <td>MOSS-Audio-8B-Thinking</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/OpenMOSS/MOSS-Audio" target="_blank" rel="noopener">Official GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>NeMo Canary / Parakeet</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://huggingface.co/nvidia/canary-1b-flash" target="_blank" rel="noopener">Canary</a> &middot; <a href="https://github.com/NVIDIA-NeMo/Speech" target="_blank" rel="noopener">NeMo</a></td>
+                </tr>
+                <tr>
+                  <td>FireRedASR2S</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/FireRedTeam/FireRedASR2S" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>SoulX-Transcriber</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/Soul-AILab/SoulX-Transcriber" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>WhisperX</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/m-bain/whisperX" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>FireRedTTS-2</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/FireRedTeam/FireRedTTS2" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>MOSS-TTSD</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/OpenMOSS/MOSS-TTSD" target="_blank" rel="noopener">Official GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>CosyVoice 2</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/FunAudioLLM/CosyVoice" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>F5-TTS</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/SWivid/F5-TTS" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>MeloTTS</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/myshell-ai/MeloTTS" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>GPT-SoVITS</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/RVC-Boss/GPT-SoVITS" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+                <tr>
+                  <td>SoulX-Podcast</td>
+                  <td class="text-muted">Nov 17, 2026</td>
+                  <td><a href="https://github.com/Soul-AILab/SoulX-Podcast" target="_blank" rel="noopener">GitHub</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+      <div class="alert alert-warning mt-4" role="alert">
+        <i class="fa-solid fa-file-shield me-2"></i>
+        Only resources on this list, or resources explicitly approved by the organizers, may be used. Please contact us
+        via the <a href="#contact">Contact</a> section if you believe a relevant open resource is missing.
+      </div>
     </div>
   </section>
 

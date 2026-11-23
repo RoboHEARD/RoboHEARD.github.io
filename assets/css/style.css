@@ -230,6 +230,13 @@ body {
   font-weight: 600;
 }
 
+.badge-new {
+  background: var(--robo-light);
+  color: var(--robo-primary);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
 /* ---------- Feature / cards ---------- */
 .feature-card,
 .track-card,
