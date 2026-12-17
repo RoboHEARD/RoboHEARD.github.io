@@ -283,10 +283,198 @@
       <div class="section-heading">
         <h2 class="section-title">Baselines</h2>
       </div>
-      <p>The organizers will provide an open-source baseline system for each track, released together with the development data on <strong>October 30, 2026</strong> (GitHub link included).</p>
-      <div class="alert alert-info" role="alert">
-        <i class="fa-solid fa-hourglass-half me-2"></i>
-        Baseline systems are being finalized and will be announced on <strong>October 30, 2026</strong>. Please check back here for the released baselines and checkpoints.
+      <p>
+        The official open-source baseline systems for <strong>Track 1</strong> and <strong>Track 2</strong> are released
+        together with the development data. Code, configurations, model checkpoints, and evaluation utilities are
+        available in the
+        <a href="https://github.com/robohead-smiip/robohead_baseline" target="_blank" rel="noopener"><strong>RoboHEARD baseline repository</strong></a>.
+      </p>
+      <div class="hero-actions mb-4">
+        <a class="btn btn-primary" href="https://github.com/robohead-smiip/robohead_baseline" target="_blank" rel="noopener"><i class="fa-brands fa-github me-1"></i>GitHub Repository</a>
+        <a class="btn btn-outline-primary" href="https://github.com/robohead-smiip/robohead_baseline/blob/main/track1/README.md" target="_blank" rel="noopener"><i class="fa-solid fa-book-open me-1"></i>Track 1 README</a>
+        <a class="btn btn-outline-primary" href="https://github.com/robohead-smiip/robohead_baseline/blob/main/track2/README.md" target="_blank" rel="noopener"><i class="fa-solid fa-book-open me-1"></i>Track 2 README</a>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="card baseline-card h-100">
+            <div class="card-body">
+              <div class="baseline-icon"><i class="fa-solid fa-layer-group"></i></div>
+              <h4 class="card-title">Track 1 Baseline <span class="track-badge">Offline</span></h4>
+              <h5 class="track-sub">Offline multi-speaker ASR</h5>
+              <p class="card-text"><strong>Pipeline:</strong> six-channel AEC audio &rarr; WPE offline + ODAS &rarr; Nemotron-3-Diarization &rarr; GPU GSS &rarr; Qwen3-ASR-1.7B (pretrained or fine-tuned).</p>
+              <ul class="track-list">
+                <li><i class="fa-solid fa-check-circle"></i> Submission: ZIP containing <code>hypothesis.seglst.json</code> (MeetEval SegLST format)</li>
+                <li><i class="fa-solid fa-check-circle"></i> Inference: <code>bash run_track1.sh --stage 1 --stop-stage 7</code></li>
+                <li><i class="fa-solid fa-check-circle"></i> Fine-tuning config: <code>conf/finetune.yaml</code></li>
+              </ul>
+              <div class="track-metric"><span class="label">Metric</span><span class="value">tcpCER (collar 5 s)</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card baseline-card h-100">
+            <div class="card-body">
+              <div class="baseline-icon"><i class="fa-solid fa-bolt"></i></div>
+              <h4 class="card-title">Track 2 Baseline <span class="track-badge">Online</span></h4>
+              <h5 class="track-sub">Streaming multi-speaker ASR</h5>
+              <p class="card-text"><strong>Pipeline:</strong> six-channel 100 ms audio packets &rarr; ODAS &rarr; Nemotron-3-Diarization (streaming) + Paraformer-zh-streaming.</p>
+              <ul class="track-list">
+                <li><i class="fa-solid fa-check-circle"></i> Submission: ZIP containing <code>predict.csv</code> and <code>partial_results.json</code></li>
+                <li><i class="fa-solid fa-check-circle"></i> Inference: implement <code>Model</code> in <code>model.py</code>; <code>bash run_track2.sh --stage 2 --stop-stage 3</code></li>
+                <li><i class="fa-solid fa-check-circle"></i> Metrics: tcpCER, ED P95, TTFST P95, RTF / RTFx</li>
+              </ul>
+              <div class="track-metric"><span class="label">Metric</span><span class="value">tcpCER (ranking) · latency eligibility</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="subsection-title mt-5">Baseline Results</h3>
+      <p class="text-muted">tcpCER with a 5 s collar; Track 2 uses SD chunk 1.12 s. Lower is better.</p>
+      <div class="table-responsive">
+        <table class="table table-striped align-middle">
+          <thead>
+            <tr>
+              <th>Track</th>
+              <th>Split</th>
+              <th>ASR Model</th>
+              <th>tcpCER (%)</th>
+              <th>ED P95 (s)</th>
+              <th>TTFST P95 (s)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Track 1</td>
+              <td>Val</td>
+              <td>Qwen3-ASR-1.7B</td>
+              <td>52.82</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>Track 1</td>
+              <td>Val</td>
+              <td>Qwen3-ASR-FT-robohead (train)</td>
+              <td><strong>50.49</strong></td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>Track 1</td>
+              <td>Development</td>
+              <td>Qwen3-ASR-1.7B</td>
+              <td>67.19</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>Track 1</td>
+              <td>Development</td>
+              <td>Qwen3-ASR-FT-robohead (train)</td>
+              <td><strong>63.36</strong></td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>Track 2</td>
+              <td>Val</td>
+              <td>Paraformer-zh-streaming</td>
+              <td>78.22</td>
+              <td>0.483</td>
+              <td>2.382</td>
+            </tr>
+            <tr>
+              <td>Track 2</td>
+              <td>Development</td>
+              <td>Paraformer-zh-streaming</td>
+              <td>81.65</td>
+              <td>0.538</td>
+              <td>4.099</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="subsection-title mt-5">Baseline Models</h3>
+      <div class="table-responsive">
+        <table class="table table-striped align-middle">
+          <thead>
+            <tr><th>Model</th><th>Track</th><th>Download</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Nemotron-3-Diarization</td>
+              <td>Track 1 &amp; Track 2</td>
+              <td><a href="https://huggingface.co/nvidia/Nemotron-3-Diarization" target="_blank" rel="noopener">Hugging Face</a></td>
+            </tr>
+            <tr>
+              <td>Qwen3-ASR-1.7B</td>
+              <td>Track 1</td>
+              <td><a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B" target="_blank" rel="noopener">Hugging Face</a></td>
+            </tr>
+            <tr>
+              <td>Qwen3-ASR-FT-robohead (optional fine-tuned)</td>
+              <td>Track 1</td>
+              <td><a href="https://huggingface.co/SMIIP-lab/Qwen3-ASR-FT-robohead" target="_blank" rel="noopener">Hugging Face</a></td>
+            </tr>
+            <tr>
+              <td>Paraformer-zh-streaming</td>
+              <td>Track 2</td>
+              <td><a href="https://huggingface.co/funasr/paraformer-zh-streaming" target="_blank" rel="noopener">Hugging Face</a> &middot; <a href="https://modelscope.cn/models/iic/speech_paraformer-large_asr_nat-zh-cn-16k-common-vocab8404-online" target="_blank" rel="noopener">ModelScope</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-muted">Download all checkpoints into each track's <code>models/</code> directory:</p>
+      <pre class="command-block"><code>python -m robohead_baseline.utils.download_models --track all</code></pre>
+
+      <h3 class="subsection-title mt-5">Evaluation</h3>
+      <div class="card-info">
+        <p>
+          The official evaluation script is
+          <a href="https://github.com/robohead-smiip/robohead_baseline/blob/main/robohead_evaluate_v1.sh" target="_blank" rel="noopener"><code>robohead_evaluate_v1.sh</code></a>,
+          run from <code>track1/</code> or <code>track2/</code>. It scores saved predictions and outputs <code>scores.json</code>;
+          Track 2 stage 2 additionally computes ED/TTFST, RTF/RTFx and checks final-text consistency.
+        </p>
+        <ul class="track-list">
+          <li><i class="fa-solid fa-shield-halved"></i> Models from top-ranked participants will be re-evaluated using the same script, including evaluation on supplementary datasets.</li>
+          <li><i class="fa-solid fa-circle-exclamation"></i> Track 2 status stays <code>accuracy_only</code> until stage 2 (latency validation) finishes; eligibility requires ED P95 &le; 1.5 s and TTFST P95 &le; 4.5 s.</li>
+          <li><i class="fa-solid fa-check-circle"></i> Ranking is by lowest tcpCER (5 s collar); text is NFKC-normalized, lowercased, tags removed, and scored with character-level MeetEval <code>tcpwer</code>.</li>
+        </ul>
+      </div>
+
+      <h3 class="subsection-title mt-5">Quick Start</h3>
+      <div class="card-info">
+        <p class="mb-2">Place <code>robohead_baseline/</code> inside <a href="https://github.com/NVIDIA-NeMo/Speech" target="_blank" rel="noopener">NeMo Speech</a>, then install from the checkout root (CUDA 13 shown; CUDA 12 compatible options in the repository README):</p>
+        <pre class="command-block"><code>git clone https://github.com/NVIDIA-NeMo/Speech.git
+cd Speech
+conda create -n robohead python=3.12 pip -y
+conda activate robohead
+
+cuda=cu130
+cupy='cupy-cuda13x[ctk]==14.2.0'
+export PIP_CONSTRAINT="$PWD/robohead_baseline/utils/constraints_$cuda.txt"
+pip install torch torchaudio --index-url "https://download.pytorch.org/whl/$cuda"
+pip install -e '.[asr]' -r robohead_baseline/requirements.txt "$cupy"
+pip install --no-build-isolation 'gss @ https://github.com/desh2608/gss/archive/10fad18cae85e2e4342c77421abc70c9c5da23ed.zip'
+pip check
+
+bash robohead_baseline/utils/setup_frontend.sh "$CONDA_PREFIX/opt/odas"
+export PATH="$CONDA_PREFIX/opt/odas/bin:$PATH"
+export LD_LIBRARY_PATH="$CONDA_PREFIX/opt/odas/lib:${LD_LIBRARY_PATH:-}"
+python -m robohead_baseline.utils.check_setup --gpu</code></pre>
+        <p class="mb-2 mt-3">Prepare the fixed train/val split once for both tracks, then run each pipeline:</p>
+        <pre class="command-block"><code>cd robohead_baseline/track1
+bash run_track1.sh --stage 0 --source-dir /path/to/RoboHEARD/train
+bash run_track1.sh --stage 1 --stop-stage 7
+
+cd ../track2
+bash run_track2.sh --stage 0
+bash run_track2.sh --stage 1 --align true
+bash run_track2.sh --stage 2 --stop-stage 3</code></pre>
+        <p class="mb-0 text-muted">AEC six-channel 16 kHz PCM16 WAVs and matching TextGrid transcripts are required; see the repository README for data preparation, session manifests, timestamped transcript formats, and submission rules.</p>
       </div>
     </div>
   </section>
@@ -385,9 +573,9 @@
               <div class="timeline-date">October 23, 2026</div>
               <div class="timeline-title">Training Data Release</div>
             </li>
-            <li class="timeline-item">
+            <li class="timeline-item completed">
               <div class="timeline-date">October 30, 2026</div>
-              <div class="timeline-title">Development Data &amp; Baseline Systems Release</div>
+              <div class="timeline-title">Development Data &amp; Baseline Systems Release <span class="badge badge-complete">Completed</span></div>
             </li>
             <li class="timeline-item">
               <div class="timeline-date">November 30, 2026</div>

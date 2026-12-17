@@ -341,6 +341,21 @@ body {
   color: var(--robo-muted);
 }
 
+.command-block {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 16px 20px;
+  border-radius: 10px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.command-block code {
+  color: inherit;
+}
+
 /* ---------- Data ---------- */
 .figure-img.img-robot {
   max-height: 360px;
