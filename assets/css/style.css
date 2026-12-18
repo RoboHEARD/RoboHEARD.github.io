@@ -664,3 +664,16 @@ body {
     right: auto;
   }
 }
+
+del {
+  color: #9a6400;
+  text-decoration: line-through;
+}
+
+ins {
+  background: #d1e7dd;
+  color: #0f5132;
+  text-decoration: none;
+  padding: 0 3px;
+  border-radius: 3px;
+}
